@@ -6,7 +6,7 @@ It gives Cleep possibility to alert you by Sms.
 Check BulkSms [sms rates on this page](http://www.bulksms.com/pricing/)
 
 ## Installation
-lick on install BulkSms module button
+* Click on install BulkSms module button
 * Restart Cleep clicking on top screen restart button
 * Wait few seconds
 * BulkSms is installed.
