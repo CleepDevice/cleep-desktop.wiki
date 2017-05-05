@@ -1,10 +1,9 @@
 # BulkSms
 
 BulkSms is an international Sms gateway.
-
 It gives Cleep possibility to alert you by Sms.
 
-Check Bulksms [Sms rates on this page](http://www.bulksms.com/pricing/)
+Check BulkSms [sms rates on this page](http://www.bulksms.com/pricing/)
 
 ## Installation
 lick on install BulkSms module button
