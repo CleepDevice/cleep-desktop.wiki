@@ -1,5 +1,3 @@
-# BulkSms
-
 BulkSms is an international Sms gateway.
 It gives Cleep possibility to alert you by Sms.
 
