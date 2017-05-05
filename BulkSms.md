@@ -3,6 +3,9 @@ It gives Cleep possibility to alert you by Sms.
 
 Check BulkSms [sms rates on this page](http://www.bulksms.com/pricing/)
 
+## Price
+This module is free to use (except credits you need to buy on BulkSms)
+
 ## Installation
 * Click on install BulkSms module button
 * Restart Cleep clicking on top screen restart button
