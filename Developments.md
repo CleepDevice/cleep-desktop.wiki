@@ -11,6 +11,7 @@ This page describes how to develop on CleepDesktop.
 ### Get sources
 open a command prompt (win+R then cmd.exe) and clone repository
 > git clone https://github.com/tangb/CleepDesktop.git
+
 then go to CleepDesktop directory
 
 ### Install packages
