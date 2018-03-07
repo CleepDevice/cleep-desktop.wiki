@@ -1,0 +1,49 @@
+This page describes how to develop on CleepDesktop.
+
+# Prepare environment
+## Windows
+### Install tools
+* install git from https://git-scm.com/download/win
+* install python from https://www.python.org/downloads/
+* install windows build tools for visual studio 2017 from https://www.visualstudio.com/downloads/#build-tools-for-visual-studio-2017 (see dedicated page [here](https://wiki.python.org/moin/WindowsCompilers))
+* install npm from https://nodejs.org/en (choose current or LTS)
+
+### Get sources
+open a command prompt (win+R then cmd.exe) and clone repository
+> git clone https://github.com/tangb/CleepDesktop.git
+then go to CleepDesktop directory
+
+### Install packages
+Inside CleepDesktop repository:
+* install python packages
+> pip install -r requirements.txt
+* install npm packages
+> npm install
+
+# Commands
+Here are available commands to launch, build and publish CleepDesktop
+
+## Targets
+A target is the name of an environment. List of available targets:
+* windows64
+* linux64
+* mac32
+* other will come later...
+
+## Developements commands
+* This command starts core (python cleepdesktopcore part) only
+> npm core-[target]
+
+* This command starts UI (electron front part) only. Please keep in mind core must runs at the same time.
+> npm ui-[target]
+
+
+## Package commands
+* This command starts CleepDesktop application locally
+> npm start
+
+* This command builds CleepDesktop (python and electron) under dist/ folder for specified target
+> npm run build-[target]
+
+* This builds and publishs CleepDesktop (python and electron) under dist/ folder and publish installers on Github repository (you must have rights to do that). Make sure global variable GH_TOKEN_CLEEPDESKTOP is referenced before.
+> npm run publish-[target]
