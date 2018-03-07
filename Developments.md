@@ -1,7 +1,12 @@
 This page describes how to develop on CleepDesktop.
 
+
+
+
 # Prepare environment
+
 ## Windows
+
 ### Install tools
 * install git from https://git-scm.com/download/win
 * install python from https://www.python.org/downloads/
@@ -20,6 +25,30 @@ Inside CleepDesktop repository:
 > pip install -r requirements.txt
 * install npm packages
 > npm install
+
+## Mac
+
+### Install tools
+* install git using graphical installer https://sourceforge.net/projects/git-osx-installer/
+* install python >=3.5 from https://www.python.org/downloads/mac-osx/
+* install npm from https://nodejs.org/en/download/
+
+### Get sources
+open a terminal and clone repository:
+> git clone https://github.com/tangb/CleepDesktop.git
+
+then go to CleepDesktop directory
+
+### Install packages
+Inside CleepDesktop repository:
+* install python packages
+> pip install -r requirements.txt
+* install npm packages
+> npm install
+
+
+
+
 
 # Commands
 Here are available commands to launch, build and publish CleepDesktop
