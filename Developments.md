@@ -17,8 +17,6 @@ This page describes how to develop on CleepDesktop.
 open a command prompt (win+R then cmd.exe) and clone repository
 > git clone https://github.com/tangb/CleepDesktop.git
 
-then go to CleepDesktop directory
-
 ### Install packages
 Inside CleepDesktop repository:
 * install python packages
@@ -36,8 +34,6 @@ Inside CleepDesktop repository:
 ### Get sources
 open a terminal and clone repository:
 > git clone https://github.com/tangb/CleepDesktop.git
-
-then go to CleepDesktop directory
 
 ### Install packages
 Inside CleepDesktop repository:
