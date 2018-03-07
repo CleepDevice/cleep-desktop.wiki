@@ -5,7 +5,7 @@ This page describes how to develop on CleepDesktop.
 ### Install tools
 * install git from https://git-scm.com/download/win
 * install python from https://www.python.org/downloads/
-* install windows build tools for visual studio 2017 from https://www.visualstudio.com/downloads/#build-tools-for-visual-studio-2017 (see dedicated page [here](https://wiki.python.org/moin/WindowsCompilers))
+* install Windows Build Tools for Visual Studio 2017 (and Visual Studio C++ redistributable) needed to build python packages from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/#build-tools-for-visual-studio-2017) (see dedicated page [here](https://wiki.python.org/moin/WindowsCompilers))
 * install npm from https://nodejs.org/en (choose current or LTS)
 
 ### Get sources
