@@ -60,11 +60,16 @@ A target is the name of an environment. List of available targets:
 
 ## Developements commands
 * This command starts core (python cleepdesktopcore part) only
-> npm core-[target]
+> npm run core-[target]
 
 * This command starts UI (electron front part) only. Please keep in mind core must runs at the same time.
-> npm ui-[target]
+> npm run ui-[target]
 
+* This command build CleepDesktop package
+> npm run build-[target]
+
+* This command build and publish on Github CleepDesktop package. Publish feature needs the env variable GH_TOKEN_CLEEPDESKTOP to be defined
+> npm run publish-[target]
 
 ## Package commands
 * This command starts CleepDesktop application locally
