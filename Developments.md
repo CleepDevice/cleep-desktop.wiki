@@ -51,11 +51,12 @@ Here are available commands to launch, build and publish CleepDesktop
 
 ## Targets
 A target is the name of an environment. List of available targets:
-* windows64
-* windows32
+* win32
+* win64
+* linux32
 * linux64
 * mac32
-* other will come later...
+* mac64
 
 ## Developements commands
 * This command starts core (python cleepdesktopcore part) only
