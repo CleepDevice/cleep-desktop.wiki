@@ -14,7 +14,7 @@ This page describes how to develop on CleepDesktop.
 * install npm from https://nodejs.org/en (choose current or LTS)
 
 ### Get sources
-open a command prompt (win+R then cmd.exe) and clone repository
+Open a command prompt (win+R then cmd.exe) and clone repository
 > git clone https://github.com/tangb/CleepDesktop.git
 
 ### Install packages
@@ -32,7 +32,7 @@ Inside CleepDesktop repository:
 * install npm from https://nodejs.org/en/download/
 
 ### Get sources
-open a terminal and clone repository:
+Open a terminal and clone repository:
 > git clone https://github.com/tangb/CleepDesktop.git
 
 ### Install packages
