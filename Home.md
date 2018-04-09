@@ -1,1 +1,1 @@
-Welcome to the Cleep wiki!
+Welcome to the CleepDesktop wiki!
