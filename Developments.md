@@ -9,22 +9,43 @@ This page describes how to develop on CleepDesktop.
 
 ### Install tools
 * install git
-> apt-get install git
+```
+apt-get install git
+```
 * install npm (official instructions [here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions))
-> curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash - && sudo apt-get install -y nodejs
+```
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash - 
+sudo apt-get install -y nodejs
+```
 * install python3
-> apt-get install python3 python3-pip
+```
+apt-get install python3 python3-pip
+```
 
 ### Get sources
 Open a command prompt (win+R then cmd.exe) and clone repository
-> git clone https://github.com/tangb/CleepDesktop.git
+```
+git clone https://github.com/tangb/CleepDesktop.git
+```
 
 ### Install packages
 Inside CleepDesktop repository:
 * install python packages
-> pip3 install -r requirements.txt
+```
+pip3 install -r requirements.txt
+```
 * install npm packages
-> npm install
+```
+npm install
+```
+
+### Troubleshoot
+If error like `ImportError: cannot import name IncompleteRead occured`, please remove pip3 from your system and install it using easy_install:
+```
+apt-get remove python3-pip
+easy_install3 pip
+```
+Then reinstall python dependencies
 
 ## Windows
 
@@ -36,14 +57,20 @@ Inside CleepDesktop repository:
 
 ### Get sources
 Open a command prompt (win+R then cmd.exe) and clone repository
-> git clone https://github.com/tangb/CleepDesktop.git
+```
+git clone https://github.com/tangb/CleepDesktop.git
+```
 
 ### Install packages
 Inside CleepDesktop repository:
 * install python packages
-> pip install -r requirements.txt
+```
+pip install -r requirements.txt
+```
 * install npm packages
-> npm install
+```
+npm install
+```
 
 ## Mac
 
@@ -54,14 +81,20 @@ Inside CleepDesktop repository:
 
 ### Get sources
 Open a terminal and clone repository:
-> git clone https://github.com/tangb/CleepDesktop.git
+```
+git clone https://github.com/tangb/CleepDesktop.git
+```
 
 ### Install packages
 Inside CleepDesktop repository:
 * install python packages
-> pip install -r requirements.txt
+```
+pip install -r requirements.txt
+```
 * install npm packages
-> npm install
+```
+npm install
+```
 
 
 
@@ -81,18 +114,28 @@ A target is the name of an environment. List of available targets:
 
 ## Developements commands
 * This command starts core (python cleepdesktopcore part) only
-> npm run core-[target]
+```
+npm run core-[target]
+```
 
 * This command starts UI (electron front part) only. Please keep in mind core must runs at the same time.
-> npm run ui-[target]
+```
+npm run ui-[target]
+```
 
 * This command starts CleepDesktop application locally. Like in production release, ui launchs core but with debug enabled.
-> npm start
+```
+npm start
+```
 
 
 ## Package commands
 * This command builds CleepDesktop (python and electron) under dist/ folder for specified target
-> npm run build-[target]
+```
+npm run build-[target]
+```
 
 * This builds and publishs CleepDesktop (python and electron) under dist/ folder and publish installers on Github repository (you must have rights to do that). Make sure global variable GH_TOKEN_CLEEPDESKTOP is defined before.
-> npm run publish-[target]
+```
+npm run publish-[target]
+```
