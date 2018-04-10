@@ -19,7 +19,7 @@ sudo apt-get install -y nodejs
 ```
 * install python3
 ```
-apt-get install python3 python3-pip
+apt-get install python3 python3-pip python3-dev
 ```
 
 ### Get sources
