@@ -40,6 +40,7 @@ apt-get remove python3-pip
 easy_install3 pip
 pip3 install -r requirements.txt
 ```
+(credits to [youngsoul](https://gist.github.com/youngsoul/d99173eff3570036c2bef9636120adf6)) 
 * install npm packages
 ```
 npm install
