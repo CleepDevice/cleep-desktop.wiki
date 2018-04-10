@@ -34,18 +34,16 @@ Inside CleepDesktop repository:
 ```
 pip3 install -r requirements.txt
 ```
+If during this command you encountered `ImportError: cannot import name IncompleteRead occured` error, please remove pip3 from your system and install it using easy_install, then retry previous command:
+```
+apt-get remove python3-pip
+easy_install3 pip
+pip3 install -r requirements.txt
+```
 * install npm packages
 ```
 npm install
 ```
-
-### Troubleshoot
-If error like `ImportError: cannot import name IncompleteRead occured`, please remove pip3 from your system and install it using easy_install:
-```
-apt-get remove python3-pip
-easy_install3 pip
-```
-Then reinstall python dependencies
 
 ## Windows
 
