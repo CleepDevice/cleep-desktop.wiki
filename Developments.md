@@ -5,6 +5,27 @@ This page describes how to develop on CleepDesktop.
 
 # Prepare environment
 
+## Linux Debian
+
+### Install tools
+* install git
+> apt-get install git
+* install npm (official instructions [here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions))
+> curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash - && sudo apt-get install -y nodejs
+* Python3 should be already installed. If not run command
+> apt-get install python3
+
+### Get sources
+Open a command prompt (win+R then cmd.exe) and clone repository
+> git clone https://github.com/tangb/CleepDesktop.git
+
+### Install packages
+Inside CleepDesktop repository:
+* install python packages
+> pip3 install -r requirements.txt
+* install npm packages
+> npm install
+
 ## Windows
 
 ### Install tools
