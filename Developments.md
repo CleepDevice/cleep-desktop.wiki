@@ -8,18 +8,20 @@ This page describes how to develop on CleepDesktop.
 ## Linux Debian
 
 ### Install tools
-* install git
+* install tools
 ```
-apt-get install git
+apt-get install git curl vim
 ```
 * install npm (official instructions [here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions))
 ```
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash - 
+curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 * install python3
 ```
-apt-get install python3 python3-pip python3-dev
+apt-get install python3 python3-distutils
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python3 get-pip.py
 ```
 
 ### Get sources
