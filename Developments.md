@@ -27,7 +27,7 @@ python3 get-pip.py
 ### Get sources
 Open a command prompt (win+R then cmd.exe) and clone repository
 ```
-git clone https://github.com/tangb/CleepDesktop.git
+git clone https://github.com/tangb/cleep-desktop.git
 ```
 
 ### Install packages
@@ -59,7 +59,7 @@ npm install
 ### Get sources
 Open a command prompt (win+R then cmd.exe) and clone repository
 ```
-git clone https://github.com/tangb/CleepDesktop.git
+git clone https://github.com/tangb/cleep-desktop.git
 ```
 
 ### Install packages
@@ -79,11 +79,12 @@ npm install
 * install git using graphical installer https://sourceforge.net/projects/git-osx-installer/
 * install python >=3.5 from https://www.python.org/downloads/mac-osx/
 * install npm from https://nodejs.org/en/download/
+* install XCode
 
 ### Get sources
 Open a terminal and clone repository:
 ```
-git clone https://github.com/tangb/CleepDesktop.git
+git clone https://github.com/tangb/cleep-desktop.git
 ```
 
 ### Install packages
