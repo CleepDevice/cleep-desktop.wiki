@@ -19,7 +19,7 @@ sudo apt-get install -y nodejs
 ```
 * install python3
 ```
-apt-get install python3 python3-distutils
+apt-get install python3 python3-distutils python3-dev
 curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 python3 get-pip.py
 ```
