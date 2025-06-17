@@ -78,7 +78,7 @@ npm ci
 # Commands
 Here are available commands to launch, build and publish cleep-desktop
 
-## Developements commands
+## Developments commands
 * To run application locally. By default application runs on debug mode
 ```
 npm run start
